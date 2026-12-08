@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A.C. Abhay – Graphic Designer for logos, print and custom products</title>
+<meta name="description" content="Freelance graphic designer in Kollam, Kerala. Logos, business cards, flyers, menus, company profiles, social ads and laser-cut custom products, delivered print-ready.">
+<meta property="og:title" content="A.C. Abhay – Graphic Designer">
+<meta property="og:description" content="Logos, print, social ads and custom laser-cut products, delivered print-ready.">
+<meta property="og:image" content="img/abhay-profile.png">
+<meta name="theme-color" content="#17131f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f2f7; --ink:#17131f; --muted:#5d566b; --line:#d9d5e3;
+  --violet:#4b2a8f; --magenta:#d6107a; --card:#ffffff;
+  --display:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#17131f;--ink:#f1eef8;--muted:#a79fb8;--line:#332c42;--card:#211b2d;--violet:#a98bff;--magenta:#ff4aa8}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.02em}
+section{padding:5rem 0}
+.lede{color:var(--muted);max-width:56ch;margin:.9rem 0 0}
+
+/* top bar + footer contact */
+.top{background:var(--ink);color:var(--paper);font-size:.88rem}
+.tb{max-width:1120px;margin:0 auto;padding:.45rem 1.25rem;display:flex;gap:.3rem 1.4rem;flex-wrap:wrap;justify-content:flex-end}
+.tb a{color:inherit;text-decoration:none}.tb a:hover{text-decoration:underline}
+@media(max-width:720px){.tb{justify-content:center;font-size:.8rem;gap:.2rem 1rem}}
+.fcontact{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-bottom:.8rem}
+.fcontact a{color:var(--ink);font-weight:500}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:800 1.15rem var(--display);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:1.4rem;align-items:center;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:.8rem 1.35rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer;font-family:var(--body);font-size:1rem}
+.btn:hover{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+nav .btn{padding:.45rem 1rem;color:var(--paper)}
+nav a.btn:hover{color:#fff}
+@media(max-width:720px){nav a:not(.btn){display:none}.profile-photo{width:78px;height:78px}}
+
+/* hero: a print proof with crop marks and a colour bar */
+.hero{padding:4.5rem 0 3.5rem}
+.proof{position:relative;padding:3rem 2rem;margin:0 .5rem}
+.proof::before,.proof::after,.proof i::before,.proof i::after{content:"";position:absolute;width:22px;height:22px;border:0 solid var(--ink)}
+.proof::before{top:0;left:0;border-width:0 1.5px 1.5px 0;transform:translate(-14px,-14px)}
+.proof::after{top:0;right:0;border-width:0 0 1.5px 1.5px;transform:translate(14px,-14px)}
+.proof i::before{bottom:0;left:0;border-width:1.5px 1.5px 0 0;transform:translate(-14px,14px)}
+.proof i::after{bottom:0;right:0;border-width:1.5px 0 0 1.5px;transform:translate(14px,14px)}
+.profile-photo{width:104px;height:104px;object-fit:cover;border-radius:50%;float:right;margin:0 0 1rem 1.5rem;border:4px solid var(--card);box-shadow:0 8px 28px rgba(23,19,31,.16)}\n.hero h1{font-size:clamp(2.6rem,8.2vw,6.4rem);font-weight:800;letter-spacing:-.035em;max-width:14ch}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:50ch;margin:1.4rem 0 2rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.bar{display:flex;margin-top:2.6rem;max-width:340px;height:14px;border:1px solid var(--ink)}
+.bar b{flex:1}
+.bar b:nth-child(1){background:#00aeef}.bar b:nth-child(2){background:#ec008c}.bar b:nth-child(3){background:#fff200}.bar b:nth-child(4){background:#000}
+.bar b:nth-child(n+5){background:linear-gradient(#000,#000);opacity:.18}.bar b:nth-child(6){opacity:.45}.bar b:nth-child(7){opacity:.7}
+.proofnote{font-size:.85rem;color:var(--muted);margin-top:.6rem}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:2.2rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line);padding-top:1.1rem}
+.facts strong{color:var(--ink)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;margin-top:2.5rem;border-top:1px solid var(--line)}
+.svc div{padding:1.6rem 1.5rem 1.8rem 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:1.3rem;font-weight:800;margin-bottom:.45rem}
+.svc p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* work */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.8rem 0 1.6rem}
+.tabs button{font:500 .95rem var(--body);background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:.45rem 1rem;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.grid button{padding:0;border:1px solid var(--line);background:var(--card);border-radius:10px;overflow:hidden;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.grid img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .3s}
+.grid button:hover img{transform:scale(1.04)}
+.grid span{display:block;padding:.6rem .8rem;font-size:.9rem;color:var(--muted)}
+.more{margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+dialog{border:0;background:transparent;padding:0;max-width:min(1100px,94vw);width:100%}
+dialog::backdrop{background:rgba(10,7,16,.88)}
+dialog img{width:100%;border-radius:8px}
+dialog p{color:#eee;margin:.7rem 0 0;text-align:center;font-size:.95rem}
+dialog .x{position:absolute;top:-2.6rem;right:0;background:#fff;color:#000;border:0;border-radius:999px;width:2.2rem;height:2.2rem;font-size:1.2rem;cursor:pointer}
+
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:800px){.two{grid-template-columns:1fr;gap:2rem}}
+.tl{list-style:none;margin:1.5rem 0 0;padding:0;border-left:2px solid var(--line)}
+.tl li{padding:0 0 1.5rem 1.3rem;position:relative}
+.tl li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--magenta)}
+.tl b{font-family:var(--display);font-size:1.15rem;display:block}
+.tl small{color:var(--muted);display:block}
+.tl p{margin:.3rem 0 0;color:var(--muted);font-size:.97rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.tools li{border:1.5px solid var(--line);border-radius:6px;padding:.3rem .7rem;font-size:.92rem;background:var(--card)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--paper)}
+.contact h2{color:var(--paper)}
+.contact .lede{color:color-mix(in srgb,var(--paper) 70%,transparent)}
+.form{display:grid;gap:1rem;margin-top:2rem;max-width:640px}
+.form label{display:grid;gap:.35rem;font-weight:500;font-size:.95rem}
+.form input,.form select,.form textarea{font:inherit;padding:.8rem .9rem;border-radius:8px;border:1.5px solid #4a4260;background:#221c30;color:#f1eef8;width:100%}
+.form textarea{min-height:120px;resize:vertical}
+.contact .btn{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.contact .btn:hover{background:#fff;color:#000;border-color:#fff}
+.contact .btn.alt{background:transparent;color:#fff;border-color:#8b82a3}
+.direct{margin-top:2rem;display:flex;gap:1.5rem;flex-wrap:wrap}
+.direct a{color:#fff}
+footer{padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><div class="tb">
+    <a href="tel:+919846803370">+91 98468 03370</a>
+    <a href="mailto:aabhay15422@gmail.com">aabhay15422@gmail.com</a>
+    <a href="https://www.instagram.com/pixel_crest_studio" target="_blank" rel="noopener">Instagram: @pixel_crest_studio</a>
+  </div></div>
+  <div class="wrap">
+    <a class="logo" href="#top">A.C. Abhay</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="btn" href="#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="proof">
+      <i></i>
+      <h1>Design that arrives print-ready.</h1>
+      <p>I'm Abhay, a graphic designer in Kollam, Kerala. I make logos, business cards, flyers, menus, company profiles and custom laser-cut products for small businesses, with files your printer can use the same day.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Start a project</a>
+        <a class="btn alt" href="#work">See my work</a>
+      </div>
+      <div class="bar" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+      <div class="proofnote">Every file checked for colour, bleed and cutting lines.</div>
+      <div class="facts">
+        <span><strong>BVA, First Class Distinction</strong> (Animation &amp; Multimedia)</span>
+        <span><strong>Experience</strong> Print, branding &amp; production</span>
+        <span><strong>Works in</strong> English, Malayalam, Hindi, Tamil, Kannada</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I can make for you</h2>
+    <p class="lede">Most clients come with one job and return with the next. Here is what I do most often.</p>
+    <div class="svc">
+      <div><h3>Logos and brand identity</h3><p>A logo that works on a signboard, an invoice and a social profile picture, with colour and layout rules so it stays consistent.</p></div>
+      <div><h3>Business cards and stationery</h3><p>Cards, letterheads, vouchers and receipt books laid out for your printer, in the sizes and bleed they ask for.</p></div>
+      <div><h3>Flyers, menus and price lists</h3><p>Clear layouts that make the offer easy to read, for restaurants, workshops, clinics and shops.</p></div>
+      <div><h3>Company profiles and roll-up banners</h3><p>Brochures and event banners that present your services in a professional way, in English or bilingual layouts.</p></div>
+      <div><h3>Social media and ad creatives</h3><p>Posters, sale banners and campaign posts sized for each platform, including national-day and seasonal offers.</p></div>
+      <div><h3>Laser-cut and UV-printed products</h3><p>Custom gifts and signage. I prepare the cutting lines and artwork, and I can operate the laser and UV machines.</p></div>
+      <div><h3>App and website UI</h3><p>Mobile app screens and web concepts, with wireframes and clickable prototypes in Figma.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="background:var(--card)">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lede">A few pieces from my portfolio. Select an image to see it larger.</p>
+    <div class="tabs" role="group" aria-label="Filter work"></div>
+    <div class="grid" id="grid"></div>
+    <div class="more">
+      <a class="btn" href="Abhay-AC-Portfolio.pdf" target="_blank" rel="noopener">Open full portfolio (PDF, 13 MB)</a>
+      <a class="btn alt" href="Abhay-AC-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>Hi, I'm Abhay</h2>
+      <p class="lede">I studied animation and multimedia, then moved into branding, print and production. Working in print shops taught me what makes a file easy to produce, and I design with that in mind. You get artwork that looks good and prints correctly the first time.</p>
+      <p class="lede">I'm used to taking a brief from busy business owners, asking only what I need, and sending drafts quickly.</p>
+      <ul class="tools" aria-label="Tools">
+        <li>Illustrator</li><li>Photoshop</li><li>CorelDRAW</li><li>Figma</li><li>Adobe XD</li><li>Canva</li><li>After Effects</li><li>Premiere Pro</li><li>Blender</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Where I've worked</h2>
+      <ul class="tl">
+        <li><b>Graphic Designer, Saarm Creations</b><small>Sept 2026 to present</small><p>Customised designs, laser cutting, engraving and UV marking.</p></li>
+        <li><b>Graphic Designer, Neotech Digital Solutions</b><small>Sept 2025 to May 2026</small><p>Branding, print media, digital advertising and UI design. A reference letter from the manager is available on request.</p></li>
+        <li><b>UI/UX Design Intern, NextIn Era Technologies</b><small>Mar to Apr 2025</small><p>Mobile app interfaces, wireframes and interactive prototypes.</p></li>
+        <li><b>Bachelor of Visual Arts, Bengaluru City University</b><small>2021 to 2025, Acharya School of Design</small><p>First Class Distinction. Also certified in UI/UX (Great Learning) and Canva design (Beep).</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Tell me what you need</h2>
+    <p class="lede">Send a few details and I'll reply with a quote and a timeline. The button opens WhatsApp with your message ready to send.</p>
+    <div class="form" role="group" aria-label="Project enquiry">
+      <label>Your name<input id="n" autocomplete="name"></label>
+      <label>What do you need?
+        <select id="t">
+          <option>Logo or branding</option><option>Business cards or stationery</option><option>Flyer, menu or price list</option><option>Company profile or banner</option><option>Social media or ad designs</option><option>Laser-cut or UV custom product</option><option>App or website UI</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Details and deadline<textarea id="m" placeholder="For example: a menu for 30 dishes, needed by next Friday"></textarea></label>
+      <div class="cta">
+        <button class="btn" id="wa" type="button">Send on WhatsApp</button>
+        <button class="btn alt" id="em" type="button">Send by email</button>
+      </div>
+    </div>
+    <div class="direct">
+      <a href="tel:+919846803370">+91 98468 03370</a>
+      <a href="mailto:aabhay15422@gmail.com">aabhay15422@gmail.com</a>
+      <a href="https://www.instagram.com/pixel_crest_studio" target="_blank" rel="noopener">Instagram: @pixel_crest_studio</a>
+      <span>Kottarakkara, Kollam, Kerala</span>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <div class="fcontact">
+    <a href="tel:+919846803370">+91 98468 03370</a>
+    <a href="mailto:aabhay15422@gmail.com">aabhay15422@gmail.com</a>
+    <a href="https://www.instagram.com/pixel_crest_studio" target="_blank" rel="noopener">Instagram: @pixel_crest_studio</a>
+  </div>
+  © 2026 A.C. Abhay. Available for freelance and remote work.
+</div></footer>
+
+<dialog id="dlg" aria-label="Work preview">
+  <button class="x" aria-label="Close preview" id="cl">×</button>
+  <img id="di" alt="">
+  <p id="dc"></p>
+</dialog>
+
+<script>
+const cats=["All","Branding","Print","Campaigns","App UI"];
+const work=[
+ [7,"Branding","Business card designs"],[11,"Branding","Business card designs"],[48,"Branding","Logo designs"],[54,"Branding","Cargo transport logo"],
+ [14,"Print","Cleaning company flyers"],[15,"Print","Restaurant menu"],[17,"Print","Car protection flyers"],[19,"Print","Services flyers"],[23,"Print","Flower shop flyers"],
+ [28,"Print","Price list design"],[31,"Print","Company profile"],[32,"Print","Company profile"],[36,"Print","Roll-up banners"],[38,"Print","Roll-up banners"],[56,"Print","Voucher and receipt designs"],
+ [40,"Campaigns","Offer posters"],[42,"Campaigns","National Day posters"],[44,"Campaigns","Black Friday sale banner"],[46,"Campaigns","Product launch banner"],
+ [66,"App UI","The Man Company app redesign"],[68,"App UI","The Man Company app redesign"],[70,"App UI","The Man Company app redesign"],[79,"App UI","MyTailMate pet app concept"],[83,"App UI","MyTailMate pet app concept"],[89,"App UI","Recipe website concept"]
+];
+const grid=document.getElementById('grid'),tabs=document.querySelector('.tabs');
+const dlg=document.getElementById('dlg'),di=document.getElementById('di'),dc=document.getElementById('dc');
+function show(c){
+  grid.innerHTML='';
+  work.filter(w=>c==='All'||w[1]===c).forEach(w=>{
+    const b=document.createElement('button');b.type='button';
+    b.innerHTML=`<img src="img/w${w[0]}.jpg" alt="${w[2]}" loading="lazy" width="960" height="540"><span>${w[2]}</span>`;
+    b.onclick=()=>{di.src=`img/w${w[0]}.jpg`;di.alt=w[2];dc.textContent=w[2];dlg.showModal()};
+    grid.appendChild(b);
+  });
+  tabs.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t.textContent===c));
+}
+cats.forEach(c=>{const t=document.createElement('button');t.type='button';t.textContent=c;t.onclick=()=>show(c);tabs.appendChild(t)});
+show('All');
+document.getElementById('cl').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function msg(){
+  const n=document.getElementById('n').value.trim(),t=document.getElementById('t').value,m=document.getElementById('m').value.trim();
+  return `Hi Abhay, I'm ${n||'a new client'}. I need: ${t}.${m?'\n\n'+m:''}`;
+}
+document.getElementById('wa').onclick=()=>window.open('https://wa.me/919846803370?text='+encodeURIComponent(msg()),'_blank','noopener');
+document.getElementById('em').onclick=()=>{location.href='mailto:aabhay15422@gmail.com?subject='+encodeURIComponent('Design enquiry: '+document.getElementById('t').value)+'&body='+encodeURIComponent(msg())};
+</script>
+</body>
+</html>
